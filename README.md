@@ -199,6 +199,9 @@ View hardware folder for device schematic
 
 View firmware folder for firmware and modification instructions
 
+# Licensing
+ESP-EEG units purchased from Cerelog may be used commercially. Firmware is MIT-licensed; hardware design files are CC-BY-NC-SA 4.0 (non-commercial reproduction only). See [LICENSE](LICENSE).
+
 
 
 # ⚠️ CRITICAL SAFETY WARNING

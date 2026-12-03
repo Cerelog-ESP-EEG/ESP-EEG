@@ -9,16 +9,21 @@ We love the hacker community! We explicitly grant permission for **Personal & Ed
 *   **Can I build my own ESP EEG?**
      If you are a student, hobbyist, or researcher, you are welcome to use our schematics to layout and assemble your own version of this board for your own personal use.
 
-*   **Can I sell the board I built?**
-    NO. You may not sell devices based on this design. The license is strictly **Non-Commercial**.
+*   **Can I sell a board I built from these schematics?**
+    No. Boards built from these files may not be sold. The design files are licensed for non-commercial use only. (This does not affect units purchased from Cerelog; those can be used commercially.)
 
 *   **Where are the PCB Layout files?**
     We do not release the PCB layout (Gerber) files. To build your own, you will need to re-route the PCB yourself using the provided schematic. We encourage this as an advanced learning exercise in mixed-signal design!
 
 
     
-## ⚠️ Licensing & Cloning Policy
-**The hardware design files in this repository are strictly for NON-COMMERCIAL use.**
+## ✅ Commercial Use of Purchased Cerelog Hardware
+**ESP-EEG is a commercial product sold by Cerelog Inc.** Units purchased from [Cerelog](https://www.cerelog.com) may be used for any purpose, including commercial research, product development, and paid services.
+
+The **non-commercial license below applies only to the design files** (schematics and documentation) in this folder. It restricts *reproducing or manufacturing* the hardware from these files, not using a device you bought from us.
+
+## ⚠️ Design File Licensing & Cloning Policy
+**The schematics and documentation in this folder are licensed for non-commercial use only.** This applies to reproducing the design, not to using Cerelog-manufactured hardware.
 
 *   ✅ **Students/Researchers:** You are free to view these schematics to understand your data, debug your board, or modify your own unit.
 *   ✅ **Hobbyists:** You are free to repair your own board.
@@ -37,6 +42,6 @@ We have chosen **not** to release the PCB layout (Gerber) files at this time to 
 This hardware is for research and development purposes only. It is not intended for the diagnosis or treatment of any disease. Always use battery power when connected to a human subject.
 
 ## 📜 License
-The documentation in this folder is released under the **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 (CC-BY-NC-SA 4.0)** license.
+The schematics and documentation in this folder (not the physical product) are released under the **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 (CC-BY-NC-SA 4.0)** license.
 
 > **Summary:** You can remix, adapt, and build upon this work non-commercially, as long as you credit Cerelog Inc. and license your new creations under the identical terms.
